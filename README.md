@@ -3,7 +3,7 @@
 Proyek Akhir Mata Kuliah **Aljabar Matriks (2 SKS)**  
 Program Studi Teknologi Informasi — Politeknik Caltex Riau (PCR)
 
-**Disusun oleh:**Nama : Amelia Khairunnisa (Nim : 2555301214)  
+**Disusun oleh:** Nama :**Amelia Khairunnisa** (Nim : **2555301214**)  
 **Alternatif Proyek:** Proyek 5 — Simulator Transformasi Geometri 2D
 
 ## Deskripsi Proyek
